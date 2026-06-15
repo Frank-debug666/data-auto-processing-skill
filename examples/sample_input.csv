@@ -1,0 +1,23 @@
+id,age,income,gender,city,text,label
+1,25,5000,Male,Beijing,"  服务很好  ",yes
+2,30,6500,Female,Shanghai,"体验不错",no
+3,,7200,Female,Beijing,"  ",yes
+4,45,,Male,Shenzhen,None,no
+5,29,5800,,Guangzhou,"一般",yes
+6,31,6100,Female,Shanghai," 推荐 ",no
+7,28,5900,Male,null,"还可以",yes
+8,1000,6000,Female,Beijing,"年龄异常值",no
+9,36,9999999,Male,Shenzhen,"收入异常值",yes
+10,27,5400,Female,Guangzhou,nan,no
+10,27,5400,Female,Guangzhou,nan,no
+11,33,6800,Male,Beijing,"满意",yes
+12,40,7500,Female,Shanghai,"  很棒",no
+13,,7000,Male,Shenzhen,"测试文本  ",yes
+14,26,,Female,Guangzhou,"普通",no
+15,38,8000,Male,Beijing,"满意",yes
+16,42,8500,Female,Shanghai,"不错",no
+17,35,6900,Male,Shenzhen,"可以",yes
+18,24,4800,Female,Guangzhou,"很好",no
+19,32,6300,Male,Beijing,"推荐",yes
+20,37,7100,Female,Shanghai,"满意",no
+
