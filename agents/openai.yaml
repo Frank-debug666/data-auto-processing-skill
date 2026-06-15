@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Auto Processing"
+  short_description: "Inspect, clean, split, and report on tabular datasets"
+  default_prompt: "Use $data-auto-processing-skill to inspect, clean, split, and report on my CSV or Excel dataset."
