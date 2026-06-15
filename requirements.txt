@@ -1,0 +1,6 @@
+pandas
+openpyxl
+xlrd
+scikit-learn
+joblib
+markdown
